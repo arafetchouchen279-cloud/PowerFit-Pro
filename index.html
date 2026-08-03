@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>مدرب المنزل والجيم Pro - FitMaster</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        darkBg: '#0b1120',
+                        cardBg: '#1e293b',
+                        cardBorder: '#334155',
+                        accentBlue: '#0284c7',
+                        accentCyan: '#06b6d4',
+                        accentOrange: '#f97316'
+                    },
+                    fontFamily: {
+                        sans: ['Segoe UI', 'Tahoma', 'Geneva', 'Verdana', 'sans-serif']
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        ::-webkit-scrollbar {
+            width: 8px;
+            height: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #0b1120;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #334155;
+            border-radius: 4px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #0284c7;
+        }
+        .glass-card {
+            background: rgba(30, 41, 59, 0.85);
+            backdrop-filter: blur(12px);
+            border: 1px solid rgba(255, 255, 255, 0.08);
+        }
+    </style>
+</head>
+<body class="bg-darkBg text-slate-100 min-h-screen pb-20 font-sans antialiased selection:bg-accentBlue selection:text-white">
+
+    <header class="sticky top-0 z-40 bg-darkBg/90 backdrop-blur-md border-b border-slate-800 px-4 py-3">
+        <div class="max-w-6xl mx-auto flex items-center justify-between">
+            <div class="flex items-center gap-3">
+                <div class="w-11 h-11 rounded-2xl bg-gradient-to-tr from-accentBlue to-accentCyan flex items-center justify-center text-white shadow-lg shadow-cyan-500/20">
+                    <i data-lucide="dumbbell" class="w-6 h-6"></i>
+                </div>
+                <div>
+                    <h1 class="text-lg font-bold text-white leading-tight">مدرب المنزل والجيم <span class="text-accentCyan text-xs px-2 py-0.5 rounded-full bg-cyan-950 border border-cyan-800">PRO</span></h1>
+                    <p class="text-xs text-slate-400">التمارين • دليل الآلات • النصائح العمرية</p>
+                </div>
+            </div>
+
+            <div class="hidden sm:flex items-center gap-4 text-xs">
+                <div class="flex items-center gap-1.5 bg-slate-800/80 px-3 py-1.5 rounded-xl border border-slate-700">
+                    <i data-lucide="clock" class="w-4 h-4 text-cyan-400"></i>
+                    <span id="stat-time" class="font-bold text-white">0</span>
+                    <span class="text-slate-400">دقيقة</span>
+                </div>
+                <div class="flex items-center gap-1.5 bg-slate-800/80 px-3 py-1.5 rounded-xl border border-slate-700">
+                    <i data-lucide="flame" class="w-4 h-4 text-orange-400"></i>
+                    <span id="stat-calories" class="font-bold text-white">0</span>
+                    <span class="text-slate-400">سعرة</span>
+                </div>
+                <div class="flex items-center gap-1.5 bg-slate-800/80 px-3 py-1.5 rounded-xl border border-slate-700">
+                    <i data-lucide="check-circle-2" class="w-4 h-4 text-emerald-400"></i>
+                    <span id="stat-completed" class="font-bold text-white">0</span>
+                    <span class="text-slate-400">تمرين</span>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main class="max-w-6xl mx-auto px-4 pt-4">
+
+        <div class="grid grid-cols-3 gap-2 mb-4 sm:hidden">
+            <div class="bg-slate-800/80 p-2.5 rounded-xl border border-slate-700/80 text-center">
+                <div
